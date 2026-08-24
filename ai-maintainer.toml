@@ -29,9 +29,9 @@ changelogs = [
 
 [budget]
 currency = "USD"
-monthly_hard_limit = 10.0
+monthly_hard_limit = 100.0
 warning_fraction = 0.8
-max_task_reservation = 2.0
+max_task_reservation = 10.0
 on_warning = "prefer-lower-cost-routes"
 on_limit = "pause-new-model-work"
 
